@@ -1,6 +1,6 @@
 {
   "name": "idurar-erp-crm",
-  "version": "3.0.0-beta.7",
+  "version": "3.0.0-beta.9",
   "engines": {
     "npm": "8.5.5"
   },
@@ -27,11 +27,11 @@
     "vite": "^4.5.0"
   },
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
-    "dev:remote": "cross-env VITE_DEV_REMOTE=remote npm run dev"
+    "dev:remote": "node init && cross-env VITE_DEV_REMOTE=remote npm run dev"
   },
   "devDependencies": {
     "@types/react": "^18.2.18",
